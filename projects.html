@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects – Yaniv Cohen Zagouri</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <canvas id="background"></canvas>
+    <div class="wrapper">
+        <header>
+            <h1 class="logo">Yaniv Cohen Zagouri</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="index.html#articles">Articles</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="section">
+            <h2>All Projects</h2>
+            <div class="project-grid">
+                <!-- Detailed Project 1 -->
+                <div class="project-card" id="fpga-accelerator">
+                    <div class="project-image" style="background-image:url('images/project1.png')"></div>
+                    <div class="project-content">
+                        <h3>High‑Performance FPGA Accelerator</h3>
+                        <p>
+                            A custom FPGA accelerator designed to speed up matrix multiplications for
+                            AI workloads. The design used efficient pipeline and parallel processing
+                            techniques to achieve a tenfold improvement over traditional CPU
+                            implementations.
+                        </p>
+                        <p><strong>Technologies:</strong> VHDL, Verilog, Vivado HLS, Python</p>
+                        <p>
+                            <a href="https://github.com/yanivcohenzagouri/fpga-accelerator" target="_blank" class="project-link">GitHub Repo</a>
+                        </p>
+                    </div>
+                </div>
+                <!-- Detailed Project 2 -->
+                <div class="project-card" id="iot-sensor">
+                    <div class="project-image" style="background-image:url('images/project2.png')"></div>
+                    <div class="project-content">
+                        <h3>ASIC Design for IoT Sensor</h3>
+                        <p>
+                            A low‑power ASIC developed for an IoT sensor platform. Designed with
+                            strict area and power constraints, this project delivered reliable
+                            performance in harsh environmental conditions.
+                        </p>
+                        <p><strong>Technologies:</strong> SystemVerilog, Cadence Encounter, C</p>
+                        <p>
+                            <a href="https://github.com/yanivcohenzagouri/iot-sensor" target="_blank" class="project-link">GitHub Repo</a>
+                        </p>
+                    </div>
+                </div>
+                <!-- Detailed Project 3 -->
+                <div class="project-card" id="backend-analytics">
+                    <div class="project-image" style="background-image:url('images/project3.png')"></div>
+                    <div class="project-content">
+                        <h3>Backend System for Data Analytics</h3>
+                        <p>
+                            Architected and implemented a backend system capable of collecting,
+                            processing, and visualising real‑time sensor data from thousands of
+                            devices. The system features distributed processing and a RESTful API.
+                        </p>
+                        <p><strong>Technologies:</strong> Python, FastAPI, PostgreSQL, Docker, AWS</p>
+                        <p>
+                            <a href="https://github.com/yanivcohenzagouri/data-analytics" target="_blank" class="project-link">GitHub Repo</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section">
+            <h2>Contact</h2>
+            <p>If you'd like to discuss a project or just say hello, feel free to reach out.</p>
+            <ul class="contact-list">
+                <li><a href="mailto:contact@example.com"><i class="fas fa-envelope"></i> contact@example.com</a></li>
+                <li><a href="https://github.com/yanivcohenzagouri" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+                <li><a href="https://linkedin.com/in/yaniv-cohen-zagouri" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>© 2025 Yaniv Cohen Zagouri. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
